@@ -1,0 +1,10 @@
+.venv*/
+__pycache__/
+datasets/
+loras/
+modelos/
+salidas/
+*.log
+*.safetensors
+*.task
+medicion*.json
